@@ -1,9 +1,9 @@
 ## Jiacheng Wang
 
 Hello there! I'm Jiacheng, a final-year Digital Security engineering student at
-[EURECOM](https://www.eurecom.fr/). I build security tools and measure them honestly:
-reverse engineering, malware analysis, machine learning for detection, and LLM agents.
-Open to collaborations, always happy to connect.
+[EURECOM](https://www.eurecom.fr/). I build software in security and AI. My projects are
+presented at [jiacwng.dev](https://jiacwng.dev). Open to collaborations, always happy to
+connect.
 
 ### Projects
 
@@ -27,11 +27,12 @@ compiler settings: AUC 0.726 against 0.570 for tlsh on Debug and Release builds.
 
 **[meerkat](https://github.com/jiacwng/meerkat)**
 
-SOC alert triage. Wazuh, Suricata and AMiner alerts become one ranked daily review queue
-with MITRE ATT&CK context. On networks unseen in training, it surfaces 57 of 60 attack
-steps against 33 when sorted by the detectors' own severity.
+Incident ranking for security teams. It orders open incidents, from a Microsoft Defender XDR
+export or a CSV file, by how earlier ones were classified, so that analysts read the likely
+true positives first. On Microsoft's GUIDE dataset, over 718 organisations, its mean average
+precision is 0.72, against 0.65 for rule and organisation history alone.
 
-`Python` `scikit-learn` `Wazuh` `Suricata` `MITRE ATT&CK`
+`Python` `pandas` `NumPy` `scikit-learn`
 
 **[mnemocrypt-enhanced](https://github.com/jiacwng/mnemocrypt-enhanced)**
 
@@ -43,7 +44,7 @@ from 48 to 9, precision from 0.60 to 0.86.
 
 **[ctf-writeups](https://github.com/jiacwng/ctf-writeups)**
 
-25 picoCTF writeups across binary exploitation, forensics, reverse engineering, web and
+26 picoCTF writeups across binary exploitation, forensics, reverse engineering, web and
 cryptography.
 
 `Assembly` `Python`
@@ -52,7 +53,6 @@ cryptography.
 
 jiacheng.wang@eurecom.fr · Paris, France · Mandarin, French, English
 
-Looking for a six-month end-of-studies internship outside France in security or AI
-engineering, available now. EURECOM provides the internship agreement.
+[Website](https://jiacwng.dev) ·
 [Resume](https://github.com/jiacwng/jiacwng/blob/main/jiacheng-wang-resume.pdf) ·
 [LinkedIn](https://www.linkedin.com/in/jiacheng-wang-a9b55a252/)
