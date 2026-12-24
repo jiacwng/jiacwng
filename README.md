@@ -1,8 +1,9 @@
 ## Jiacheng Wang
 
 Hello there! I'm Jiacheng, a final-year Digital Security engineering student at
-[EURECOM](https://www.eurecom.fr/). I build software in security and AI. My projects are
-presented at [jiacwng.dev](https://jiacwng.dev). Open to collaborations, always happy to
+[EURECOM](https://www.eurecom.fr/). I've been experimenting with security in a broad sense:
+systems and networks, software, machine learning and AI. Some of what I've been working on is
+below and at [jiacwng.dev](https://jiacwng.dev). Open to collaborations, always happy to
 connect.
 
 ### Projects
